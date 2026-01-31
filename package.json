@@ -1,0 +1,15 @@
+{
+  "name": "hotmail-checker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "build": "cd frontend && npm install && npm run build",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "render-build": "npm run install:all && npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
